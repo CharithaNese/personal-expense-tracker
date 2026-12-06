@@ -148,3 +148,14 @@ In the future, I would like to add user login, monthly reports, PDF downloads, a
 ## Development Support
 
 I used AI assistance for guidance, debugging, and understanding certain parts of the implementation. I reviewed and tested the application while developing it.
+
+## Application Screenshots
+
+### 1. Expense Tracker Dashboard
+![Dashboard](screenshots/1.dashboard.png)
+
+### 2. Monthly Budget Tracker
+![Budget Tracker](screenshots/2.budget_tracker.png)
+
+### 3. Expense List
+![Expense List](screenshots/3.expense_list.png)
